@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f5f2">
+  <title>Stride — Shoes for wherever life takes you</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="brand-mark">S</span>stride</a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#location">Visit us</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-button" id="cartButton">Bag <span class="cart-count" id="cartCount">0</span></button>
+      <button class="icon-button" id="adminButton">Admin</button>
+      <button class="menu-button" id="menuButton">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" id="home">
+    <div class="hero-panel">
+      <div class="hero-copy">
+        <span class="eyebrow">Good shoes. Better days.</span>
+        <h1>Find your<br>next stride.</h1>
+        <p>Everyday essentials and statement-makers, picked for the way you actually move.</p>
+        <a class="button button-lime" href="#shop">Shop the collection →</a>
+      </div>
+      <span class="hero-note">New season · 2026</span>
+    </div>
+  </section>
+
+  <div class="wrap features">
+    <div class="feature"><span class="feature-icon">↗</span><div><strong>Free shipping</strong><span>On orders over $100</span></div></div>
+    <div class="feature"><span class="feature-icon">↺</span><div><strong>Easy returns</strong><span>30 days to find your fit</span></div></div>
+    <div class="feature"><span class="feature-icon">♡</span><div><strong>Made to move</strong><span>Comfort comes standard</span></div></div>
+  </div>
+
+  <section class="wrap shop-section" id="shop">
+    <div class="section-heading">
+      <div><span class="eyebrow">The good stuff</span><h2>Step into something good.</h2></div>
+      <p>Thoughtful design, all-day comfort, and a little something for every kind of day.</p>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section class="wrap location-section" id="location">
+    <div class="section-heading">
+      <div><span class="eyebrow">Come say hello</span><h2>Find your way to Stride.</h2></div>
+      <p>Drop by, explore the collection, and get help finding your perfect fit.</p>
+    </div>
+
+    <div class="map-card">
+      <div class="location-copy">
+        <span class="eyebrow">Visit our shop</span>
+        <h2>See you soon.</h2>
+        <p class="location-address">Stride Shoes · Tabang, Philippines</p>
+        <p class="location-note">Find our shop location using the interactive map.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Tabang%2C%20Philippines" target="_blank" rel="noopener noreferrer">
+          Open larger map ↗
+        </a>
+      </div>
+
+      <iframe
+        class="map-frame"
+        title="Map showing Tabang, Philippines"
+        src="https://maps.google.com/maps?q=Tabang%2C%20Philippines&t=&z=14&ie=UTF8&iwloc=&output=embed"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <section class="wrap" id="booking">
+    <div class="booking">
+      <div>
+        <span class="eyebrow">A better fit starts here</span>
+        <h2>Try them on. Take your time.</h2>
+        <p>Book a one-on-one fitting at our shop. We’ll help you find the right size, the right feel, and your new favorite pair.</p>
+        <button class="button" id="bookingButton">Reserve a fitting →</button>
+      </div>
+      <div class="booking-mark">↗</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="#home"><span class="brand-mark">S</span>stride</a>
+    <span>Made for wherever life takes you. © <span id="year"></span> Stride Shoes.</span>
+    <span>Questions? hello@stride.example</span>
+  </div>
+</footer>
+
+<div class="overlay" id="modalOverlay">
+  <section class="dialog" id="modalContent" role="dialog" aria-modal="true"></section>
+</div>
+
+<div class="overlay" id="adminOverlay">
+  <section class="dialog dialog-wide" id="adminContent" role="dialog" aria-modal="true"></section>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
